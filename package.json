@@ -9,22 +9,22 @@
     "db:push": "drizzle-kit push",
     "db:studio": "drizzle-kit studio",
     "dev": "next dev",
-    "lint": "next lint",
+    "lint": "eslint .",
     "start": "next start",
     "deploy:wrangler": "wrangler deploy src/server/index.ts",
     "secrets:wrangler": "wrangler secret bulk .dev.vars"
   },
   "dependencies": {
-    "@neondatabase/serverless": "^0.10.4",
+    "@neondatabase/serverless": "^1.2.2",
     "@tailwindcss/postcss": "^4.0.0",
     "@tanstack/react-query": "^5.51.23",
     "clsx": "^2.1.1",
     "country-flag-icons": "^1.5.19",
-    "drizzle-orm": "^0.39.0",
-    "hono": "^4.7.0",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^4.13.23",
     "jstack": "^1.1.1",
     "lucide-react": "^0.518.0",
-    "next": "15.1.11",
+    "next": "15.5.29",
     "next-intl": "^4.1.0",
     "qrcode": "^1.5.4",
     "react": "^19.0.0",
@@ -34,24 +34,31 @@
     "superjson": "^2.2.1",
     "tailwind-merge": "^2.5.2",
     "twilio": "^5.7.1",
-    "zod": "^3.24.1"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250214.0",
+    "@eslint/eslintrc": "^3",
     "@types/node": "^22.10.6",
     "@types/qrcode": "^1.5.5",
     "@types/react": "^19.0.7",
     "@types/react-dom": "^19.0.3",
     "@types/rtl-detect": "^1.0.3",
     "dotenv": "^16.4.5",
-    "drizzle-kit": "^0.30.1",
+    "drizzle-kit": "^0.31.11",
     "eslint": "^9.18.0",
-    "eslint-config-next": "^15.1.4",
+    "eslint-config-next": "^15.5.29",
     "eslint-plugin-drizzle": "^0.2.3",
     "postcss": "^8",
     "tailwindcss": "^4.0.0",
     "typescript": "^5",
     "wrangler": "^4.0.0"
   },
-  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e",
+  "resolutions": {
+    "postcss": "^8.5.34"
+  },
+  "engines": {
+    "node": ">=22"
+  }
 }
